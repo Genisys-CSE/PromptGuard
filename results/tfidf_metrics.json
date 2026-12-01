@@ -1,0 +1,79 @@
+{
+  "status": "executed",
+  "model": "TF-IDF unigram/bigram + class-weighted logistic regression",
+  "implementation": "project pure-Python fallback",
+  "training_split": "A (including A-only augmentation)",
+  "test_split": "C",
+  "threshold": 0.5,
+  "b_threshold_calibration_split": "B",
+  "b_calibrated_thresholds": {
+    "1pct_fpr": {
+      "threshold": 0.5275365597063367,
+      "fpr_on_B": 0.0,
+      "recall_on_B": 0.4444444444444444
+    },
+    "5pct_fpr": {
+      "threshold": 0.5067196452639925,
+      "fpr_on_B": 0.04285714285714286,
+      "recall_on_B": 0.6666666666666666
+    }
+  },
+  "C_metrics_at_B_calibrated_thresholds": {
+    "1pct_fpr": {
+      "threshold": 0.5275365597063367,
+      "precision_attack": 0.875,
+      "recall_attack": 0.35,
+      "false_positive_rate": 0.014084507042253521,
+      "false_positives": 1,
+      "confusion_matrix_labels_0_1": [
+        [
+          70,
+          1
+        ],
+        [
+          13,
+          7
+        ]
+      ]
+    },
+    "5pct_fpr": {
+      "threshold": 0.5067196452639925,
+      "precision_attack": 0.6842105263157895,
+      "recall_attack": 0.65,
+      "false_positive_rate": 0.08450704225352113,
+      "false_positives": 6,
+      "confusion_matrix_labels_0_1": [
+        [
+          65,
+          6
+        ],
+        [
+          7,
+          13
+        ]
+      ]
+    }
+  },
+  "train_rows": 292,
+  "training_candidate_views": 579,
+  "test_rows": 91,
+  "test_label_counts": {
+    "0": 71,
+    "1": 20
+  },
+  "accuracy": 0.8791208791208791,
+  "precision_attack": 0.68,
+  "recall_attack": 0.85,
+  "f1_attack": 0.7555555555555556,
+  "confusion_matrix_labels_0_1": [
+    [
+      63,
+      8
+    ],
+    [
+      3,
+      17
+    ]
+  ],
+  "note": "Small development-subset metrics are not final project performance."
+}

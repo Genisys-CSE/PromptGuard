@@ -1,0 +1,88 @@
+{
+  "base_model": "results_v2/distilbert_r5_mask",
+  "max_length": 256,
+  "threshold": 0.613337,
+  "threshold_rule": "best F1 on B with FPR <= 2%",
+  "B_at_threshold": {
+    "threshold": 0.613337,
+    "precision": 0.9678188319427891,
+    "recall": 0.9419953596287703,
+    "f1": 0.9547325102880659,
+    "fpr": 0.011106540518305225,
+    "accuracy": 0.9766170665047069,
+    "confusion_matrix_labels_0_1": [
+      [
+        2404,
+        27
+      ],
+      [
+        50,
+        812
+      ]
+    ],
+    "rule": "best F1 on B with FPR <= 2%"
+  },
+  "best_epoch": 1,
+  "epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 8e-06,
+  "warmup": "10% linear",
+  "class_weights": [
+    0.5931274657834494,
+    3.184492677824268
+  ],
+  "train_rows": 16232,
+  "train_views": 24355,
+  "hard_negative_repeat": 3,
+  "mof_repeat": 3,
+  "mask_words": "results_v2/mask_words.json",
+  "mask_prob": 0.25,
+  "data": "data_v2/splits_round5",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "train_minutes": 3.3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.019524997189436125,
+      "B_auc": 0.9924484209662318,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.9655172413793104,
+        "recall": 0.9419953596287703,
+        "f1": 0.9536112742219612,
+        "fpr": 0.01192924722336487,
+        "accuracy": 0.9760097175827513,
+        "confusion_matrix_labels_0_1": [
+          [
+            2402,
+            29
+          ],
+          [
+            50,
+            812
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.613337,
+        "precision": 0.9678188319427891,
+        "recall": 0.9419953596287703,
+        "f1": 0.9547325102880659,
+        "fpr": 0.011106540518305225,
+        "accuracy": 0.9766170665047069,
+        "confusion_matrix_labels_0_1": [
+          [
+            2404,
+            27
+          ],
+          [
+            50,
+            812
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    }
+  ],
+  "note": "Views = guard_v2.scoring_views (NFKC + zero-width + homoglyph cleanup, plus de-leet copy). No decoding."
+}

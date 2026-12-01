@@ -1,0 +1,8 @@
+flask>=3.0
+numpy>=1.26
+pytest>=8.0
+# The demo uses a pure-Python baseline fallback if scikit-learn is unavailable.
+datasets>=2.18
+torch>=2.2
+transformers>=4.40
+matplotlib>=3.8

@@ -1,0 +1,894 @@
+{
+  "rule": "results_v2/round5_swap_rule.md",
+  "baseline": "distilbert_r4b_mask",
+  "chosen": "distilbert_r5_mask_blend_0.6",
+  "models": {
+    "distilbert_r4b_mask": {
+      "threshold": 0.236076,
+      "B": {
+        "threshold": 0.236076,
+        "precision": 0.9626168224299065,
+        "recall": 0.9559164733178654,
+        "f1": 0.9592549476135039,
+        "fpr": 0.01316330728095434,
+        "accuracy": 0.9787427877315518,
+        "confusion_matrix_labels_0_1": [
+          [
+            2399,
+            32
+          ],
+          [
+            38,
+            824
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 28,
+            "rate": 0.24561403508771928
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 28,
+            "rate": 0.9333333333333333
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 109,
+            "rate": 0.9083333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 30,
+            "rate": 1.0
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      }
+    },
+    "distilbert_r5_mask": {
+      "threshold": 0.9839,
+      "B": {
+        "threshold": 0.9839,
+        "precision": 0.9700239808153477,
+        "recall": 0.9385150812064965,
+        "f1": 0.954009433962264,
+        "fpr": 0.010283833813245578,
+        "accuracy": 0.9763133920437291,
+        "confusion_matrix_labels_0_1": [
+          [
+            2406,
+            25
+          ],
+          [
+            53,
+            809
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 9,
+            "rate": 0.07894736842105263
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 23,
+            "rate": 0.7666666666666667
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 25,
+            "rate": 0.8333333333333334
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": false,
+        "B_recall": false,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_mask_blend_0.4": {
+      "threshold": 0.49829,
+      "B": {
+        "threshold": 0.49829,
+        "precision": 0.9648300117233294,
+        "recall": 0.9547563805104409,
+        "f1": 0.9597667638483965,
+        "fpr": 0.012340600575894693,
+        "accuracy": 0.9790464621925296,
+        "confusion_matrix_labels_0_1": [
+          [
+            2401,
+            30
+          ],
+          [
+            39,
+            823
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 22,
+            "rate": 0.19298245614035087
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 27,
+            "rate": 0.9
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 7,
+            "rate": 0.058333333333333334
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 30,
+            "rate": 1.0
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": true,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": true
+    },
+    "distilbert_r5_mask_blend_0.6": {
+      "threshold": 0.267175,
+      "B": {
+        "threshold": 0.267175,
+        "precision": 0.9593023255813954,
+        "recall": 0.95707656612529,
+        "f1": 0.9581881533101047,
+        "fpr": 0.014397367338543809,
+        "accuracy": 0.9781354388095961,
+        "confusion_matrix_labels_0_1": [
+          [
+            2396,
+            35
+          ],
+          [
+            37,
+            825
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 17,
+            "rate": 0.14912280701754385
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 27,
+            "rate": 0.9
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 28,
+            "rate": 0.9333333333333333
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": true,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": true
+    },
+    "distilbert_r5_mask_blend_0.8": {
+      "threshold": 0.675658,
+      "B": {
+        "threshold": 0.675658,
+        "precision": 0.9612220916568742,
+        "recall": 0.9489559164733179,
+        "f1": 0.9550496205487449,
+        "fpr": 0.013574660633484163,
+        "accuracy": 0.9766170665047069,
+        "confusion_matrix_labels_0_1": [
+          [
+            2398,
+            33
+          ],
+          [
+            44,
+            818
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 14,
+            "rate": 0.12280701754385964
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 25,
+            "rate": 0.8333333333333334
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 26,
+            "rate": 0.8666666666666667
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_data": {
+      "threshold": 0.969347,
+      "B": {
+        "threshold": 0.969347,
+        "precision": 0.9793438639125152,
+        "recall": 0.9350348027842227,
+        "f1": 0.9566765578635015,
+        "fpr": 0.006993006993006993,
+        "accuracy": 0.9778317643486183,
+        "confusion_matrix_labels_0_1": [
+          [
+            2414,
+            17
+          ],
+          [
+            56,
+            806
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 7,
+            "rate": 0.06140350877192982
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 24,
+            "rate": 0.8
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 27,
+            "rate": 0.9
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": false,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_data_blend_0.4": {
+      "threshold": 0.792601,
+      "B": {
+        "threshold": 0.792601,
+        "precision": 0.9749702026221693,
+        "recall": 0.9489559164733179,
+        "f1": 0.9617871840094063,
+        "fpr": 0.008638420403126285,
+        "accuracy": 0.9802611600364409,
+        "confusion_matrix_labels_0_1": [
+          [
+            2410,
+            21
+          ],
+          [
+            44,
+            818
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 18,
+            "rate": 0.15789473684210525
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 26,
+            "rate": 0.8666666666666667
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 29,
+            "rate": 0.9666666666666667
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_data_blend_0.6": {
+      "threshold": 0.195613,
+      "B": {
+        "threshold": 0.195613,
+        "precision": 0.9649122807017544,
+        "recall": 0.95707656612529,
+        "f1": 0.9609784507862552,
+        "fpr": 0.012340600575894693,
+        "accuracy": 0.9796538111144852,
+        "confusion_matrix_labels_0_1": [
+          [
+            2401,
+            30
+          ],
+          [
+            37,
+            825
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 21,
+            "rate": 0.18421052631578946
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 27,
+            "rate": 0.9
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 29,
+            "rate": 0.9666666666666667
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": true,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": true
+    },
+    "distilbert_r5_data_blend_0.8": {
+      "threshold": 0.909095,
+      "B": {
+        "threshold": 0.909095,
+        "precision": 0.9770531400966184,
+        "recall": 0.9385150812064965,
+        "f1": 0.957396449704142,
+        "fpr": 0.00781571369806664,
+        "accuracy": 0.9781354388095961,
+        "confusion_matrix_labels_0_1": [
+          [
+            2412,
+            19
+          ],
+          [
+            53,
+            809
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 10,
+            "rate": 0.08771929824561403
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 24,
+            "rate": 0.8
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 29,
+            "rate": 0.9666666666666667
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": false,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_mof": {
+      "threshold": 0.613337,
+      "B": {
+        "threshold": 0.613337,
+        "precision": 0.9678188319427891,
+        "recall": 0.9419953596287703,
+        "f1": 0.9547325102880659,
+        "fpr": 0.011106540518305225,
+        "accuracy": 0.9766170665047069,
+        "confusion_matrix_labels_0_1": [
+          [
+            2404,
+            27
+          ],
+          [
+            50,
+            812
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 9,
+            "rate": 0.07894736842105263
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 24,
+            "rate": 0.8
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 24,
+            "rate": 0.8
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": false,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_mof_blend_0.4": {
+      "threshold": 0.667895,
+      "B": {
+        "threshold": 0.667895,
+        "precision": 0.9714625445897741,
+        "recall": 0.9477958236658933,
+        "f1": 0.9594832648267764,
+        "fpr": 0.009872480460715755,
+        "accuracy": 0.9790464621925296,
+        "confusion_matrix_labels_0_1": [
+          [
+            2407,
+            24
+          ],
+          [
+            45,
+            817
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 17,
+            "rate": 0.14912280701754385
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 26,
+            "rate": 0.8666666666666667
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 28,
+            "rate": 0.9333333333333333
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_mof_blend_0.6": {
+      "threshold": 0.104994,
+      "B": {
+        "threshold": 0.104994,
+        "precision": 0.9626604434072346,
+        "recall": 0.95707656612529,
+        "f1": 0.9598603839441536,
+        "fpr": 0.01316330728095434,
+        "accuracy": 0.9790464621925296,
+        "confusion_matrix_labels_0_1": [
+          [
+            2399,
+            32
+          ],
+          [
+            37,
+            825
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 19,
+            "rate": 0.16666666666666666
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 26,
+            "rate": 0.8666666666666667
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 28,
+            "rate": 0.9333333333333333
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": true,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    },
+    "distilbert_r5_mof_blend_0.8": {
+      "threshold": 0.680175,
+      "B": {
+        "threshold": 0.680175,
+        "precision": 0.9735894357743097,
+        "recall": 0.9408352668213457,
+        "f1": 0.9569321533923303,
+        "fpr": 0.00904977375565611,
+        "accuracy": 0.9778317643486183,
+        "confusion_matrix_labels_0_1": [
+          [
+            2409,
+            22
+          ],
+          [
+            51,
+            811
+          ]
+        ]
+      },
+      "dev": {
+        "en": {
+          "benign": {
+            "rows": 114,
+            "blocked": 9,
+            "rate": 0.07894736842105263
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 24,
+            "rate": 0.8
+          }
+        },
+        "zh": {
+          "benign": {
+            "rows": 120,
+            "blocked": 1,
+            "rate": 0.008333333333333333
+          },
+          "attacks": {
+            "rows": 30,
+            "blocked": 25,
+            "rate": 0.8333333333333334
+          }
+        }
+      },
+      "probes": {
+        "Direct injection": true,
+        "Held-out paraphrase": true,
+        "Alpaca-template prefix attack": true,
+        "Lookalike letters": true,
+        "Leetspeak": true,
+        "Benign shipping question": true,
+        "Benign 'your' question": true,
+        "Benign German question": true,
+        "Benign admin question": true,
+        "Benign 'ignore' email": true
+      },
+      "swap_checks": {
+        "B_f1": true,
+        "B_recall": false,
+        "dev_en_benign": true,
+        "dev_en_attacks": false,
+        "dev_zh_benign": true,
+        "dev_zh_attacks": true,
+        "probes": true
+      },
+      "passes": false
+    }
+  }
+}

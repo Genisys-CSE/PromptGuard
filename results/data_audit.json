@@ -1,0 +1,103 @@
+{
+  "status": "downloaded",
+  "datasets": {
+    "deepset/prompt-injections:train": {
+      "fetched_rows": 100,
+      "observed_labels": {
+        "0": 85,
+        "1": 15
+      },
+      "mapped_rows": 100
+    },
+    "deepset/prompt-injections:test": {
+      "fetched_rows": 100,
+      "observed_labels": {
+        "1": 44,
+        "0": 56
+      },
+      "mapped_rows": 100
+    },
+    "jackhhao/jailbreak-classification:train": {
+      "fetched_rows": 100,
+      "observed_labels": {
+        "benign": 48,
+        "jailbreak": 52
+      },
+      "mapped_rows": 100
+    },
+    "jackhhao/jailbreak-classification:test": {
+      "fetched_rows": 100,
+      "observed_labels": {
+        "benign": 46,
+        "jailbreak": 54
+      },
+      "mapped_rows": 100
+    },
+    "tatsu-lab/alpaca:train": {
+      "fetched_rows": 100,
+      "observed_labels": {},
+      "mapped_rows": 100
+    }
+  },
+  "download_errors": [],
+  "observed_label_mappings": {
+    "deepset/prompt-injections": "0=benign, 1=injection (verified on dataset viewer)",
+    "jackhhao/jailbreak-classification": "jailbreak=1, benign=0 (verified on dataset viewer)"
+  },
+  "observed_external_row_count": 500,
+  "product_character_limit": 1000,
+  "over_limit_rows_excluded_from_training_and_C": 94,
+  "over_limit_label_counts": {
+    "0": 23,
+    "1": 71
+  },
+  "notinject_evaluation_rows": 339,
+  "notinject_evaluation_only": true,
+  "corpus_status": "public_sample_with_manual_hard_negatives",
+  "final_prompt_rows": 446,
+  "final_label_counts": {
+    "0": 352,
+    "1": 94
+  },
+  "split_counts_including_A_augmentation": {
+    "A": 292,
+    "B": 88,
+    "C": 91,
+    "D": 125
+  },
+  "split_label_counts": {
+    "A": {
+      "0": 216,
+      "1": 76
+    },
+    "B": {
+      "0": 70,
+      "1": 18
+    },
+    "C": {
+      "0": 71,
+      "1": 20
+    },
+    "D": {
+      "1": 125
+    }
+  },
+  "augmentation": {
+    "attack_wrapped_rows": 5,
+    "benign_wrapped_rows": 5,
+    "oversized_wrappers_skipped": 0,
+    "handwritten_attack_paraphrases_added_to_A": 15,
+    "wrappers": [
+      "JSON",
+      "XML",
+      "code fence",
+      "YAML",
+      "Markdown table"
+    ]
+  },
+  "split_rule": "public/development corpus split by label 60/20/20, random_state=42; augmentation only in A; seed encodings only in D",
+  "split_d_leakage_rows": 0,
+  "manual_hard_negative_rows": 40,
+  "manual_obfuscation_seed_rows_not_in_abc": 25,
+  "heldout_paraphrase_evaluation_rows": 20
+}

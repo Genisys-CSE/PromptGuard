@@ -1,0 +1,55 @@
+device=cuda train rows=10292 views=15011 (benign 12174, attack 2837) class weights=[0.617, 2.646] B rows=3293
+W1117 19:11:18.642000 6212 .venv-win\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  50%|#####     | 50/100 [00:00<00:00, 468.18it/s]Loading weights: 100%|##########| 100/100 [00:00<00:00, 917.22it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 1 step 50/470 loss 0.6771 (10s)
+epoch 1 step 100/470 loss 0.5785 (19s)
+epoch 1 step 150/470 loss 0.4823 (29s)
+epoch 1 step 200/470 loss 0.4145 (39s)
+epoch 1 step 250/470 loss 0.3607 (48s)
+epoch 1 step 300/470 loss 0.3313 (58s)
+epoch 1 step 350/470 loss 0.3028 (68s)
+epoch 1 step 400/470 loss 0.2860 (78s)
+epoch 1 step 450/470 loss 0.2686 (88s)
+epoch 1 step 470/470 loss 0.2649 (92s)
+epoch 1: train loss 0.2649 | B AUC 0.9907 | B F1@0.5 0.914 | B F1@0.971 0.944 (FPR 0.015)
+epoch 2 step 50/470 loss 0.0883 (10s)
+epoch 2 step 100/470 loss 0.0823 (20s)
+epoch 2 step 150/470 loss 0.0776 (30s)
+epoch 2 step 200/470 loss 0.0744 (40s)
+epoch 2 step 250/470 loss 0.0773 (50s)
+epoch 2 step 300/470 loss 0.0750 (59s)
+epoch 2 step 350/470 loss 0.0728 (69s)
+epoch 2 step 400/470 loss 0.0713 (79s)
+epoch 2 step 450/470 loss 0.0688 (88s)
+epoch 2 step 470/470 loss 0.0680 (92s)
+epoch 2: train loss 0.0680 | B AUC 0.9918 | B F1@0.5 0.951 | B F1@0.818 0.959 (FPR 0.014)
+epoch 3 step 50/470 loss 0.0185 (10s)
+epoch 3 step 100/470 loss 0.0144 (19s)
+epoch 3 step 150/470 loss 0.0180 (29s)
+epoch 3 step 200/470 loss 0.0204 (38s)
+epoch 3 step 250/470 loss 0.0231 (48s)
+epoch 3 step 300/470 loss 0.0234 (58s)
+epoch 3 step 350/470 loss 0.0215 (68s)
+epoch 3 step 400/470 loss 0.0211 (78s)
+epoch 3 step 450/470 loss 0.0217 (87s)
+epoch 3 step 470/470 loss 0.0214 (91s)
+epoch 3: train loss 0.0214 | B AUC 0.9923 | B F1@0.5 0.961 | B F1@0.664 0.963 (FPR 0.010)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  4.37it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  4.37it/s]
+saved best epoch 3 to D:\ai_project_main\promptguard\results_v2\distilbert | threshold 0.6643 (best F1 on B with FPR <= 2%) | 4.9 min
+exit 0

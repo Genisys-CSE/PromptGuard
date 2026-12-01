@@ -1,0 +1,27 @@
+{
+  "threshold": 0.909095,
+  "threshold_rule": "best F1 on B with FPR <= 2%",
+  "B_at_threshold": {
+    "threshold": 0.909095,
+    "precision": 0.9770531400966184,
+    "recall": 0.9385150812064965,
+    "f1": 0.957396449704142,
+    "fpr": 0.00781571369806664,
+    "accuracy": 0.9781354388095961,
+    "confusion_matrix_labels_0_1": [
+      [
+        2412,
+        19
+      ],
+      [
+        53,
+        809
+      ]
+    ]
+  },
+  "blend": {
+    "reference": "distilbert_r4b_mask",
+    "multilingual": "distilbert_r5_data",
+    "multilingual_weight": 0.8
+  }
+}

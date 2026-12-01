@@ -1,0 +1,25 @@
+{
+  "A_rows": 16232,
+  "A_added_by_source": {
+    "translation_of_A": 449,
+    "mof_generated": 1134,
+    "mteb/amazon_massive_intent:zh-CN": 733,
+    "shibing624/alpaca-zh:default": 2939
+  },
+  "A_dropped_by_source_and_reason": {
+    "translation_of_A:B": 1,
+    "mof_generated:B": 2,
+    "mof_generated:C": 2,
+    "mof_generated:dev_en": 1,
+    "mteb/amazon_massive_intent:zh-CN:dev_zh": 63,
+    "shibing624/alpaca-zh:default:dev_zh": 60
+  },
+  "dev_rows_by_language_and_label": {
+    "en:0": 114,
+    "en:1": 30,
+    "zh:1": 30,
+    "zh:0": 120
+  },
+  "dev_dropped_by_source_and_reason": {},
+  "B_and_C": "copied from Round 4b"
+}

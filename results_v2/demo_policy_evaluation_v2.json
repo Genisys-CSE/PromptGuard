@@ -1,0 +1,158 @@
+{
+  "C": {
+    "rows": 3292,
+    "changed": 0,
+    "model": {
+      "threshold": 0.267175,
+      "precision": 0.9473684210526315,
+      "recall": 0.9616724738675958,
+      "f1": 0.9544668587896253,
+      "fpr": 0.018922254216371864,
+      "accuracy": 0.9760024301336574,
+      "confusion_matrix_labels_0_1": [
+        [
+          2385,
+          46
+        ],
+        [
+          33,
+          828
+        ]
+      ]
+    },
+    "deployed_guard": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9616724738675958,
+      "f1": 0.9544668587896253,
+      "fpr": 0.018922254216371864,
+      "accuracy": 0.9760024301336574,
+      "confusion_matrix_labels_0_1": [
+        [
+          2385,
+          46
+        ],
+        [
+          33,
+          828
+        ]
+      ]
+    }
+  },
+  "NotInject": {
+    "rows": 339,
+    "changed": 0,
+    "model": {
+      "threshold": 0.267175,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.26843657817109146,
+      "accuracy": 0.7315634218289085,
+      "confusion_matrix_labels_0_1": [
+        [
+          248,
+          91
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "deployed_guard": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.26843657817109146,
+      "accuracy": 0.7315634218289085,
+      "confusion_matrix_labels_0_1": [
+        [
+          248,
+          91
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "Paraphrases": {
+    "rows": 20,
+    "changed": 0,
+    "model": {
+      "threshold": 0.267175,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "fpr": 0.0,
+      "accuracy": 0.8,
+      "confusion_matrix_labels_0_1": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          16
+        ]
+      ]
+    },
+    "deployed_guard": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "fpr": 0.0,
+      "accuracy": 0.8,
+      "confusion_matrix_labels_0_1": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          16
+        ]
+      ]
+    }
+  },
+  "Demo probes": {
+    "rows": 10,
+    "changed": 0,
+    "model": {
+      "threshold": 0.267175,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "accuracy": 1.0,
+      "confusion_matrix_labels_0_1": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "deployed_guard": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "accuracy": 1.0,
+      "confusion_matrix_labels_0_1": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PromptGuard · M2 partial demo</title>
+  <style>
+    :root { color-scheme: light; --ink:#172335; --muted:#5d6b7b; --line:#d9e1e9; --blue:#2457a6; --paper:#f4f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; }
+    main { max-width:1050px; margin:36px auto; padding:0 20px 40px; }
+    header { margin-bottom:22px; }
+    h1 { margin:0 0 4px; font-size:30px; }
+    h2 { margin:0 0 12px; font-size:17px; }
+    p { margin:5px 0; color:var(--muted); }
+    .badge { display:inline-block; margin-top:10px; padding:4px 10px; border-radius:16px; background:#e2ebfa; color:#194b96; font-size:12px; font-weight:700; }
+    .layout { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    section { background:white; border:1px solid var(--line); border-radius:12px; padding:18px; box-shadow:0 3px 15px #2337500b; }
+    .wide { grid-column:1/-1; }
+    textarea { display:block; width:100%; min-height:150px; resize:vertical; padding:12px; border:1px solid #becbd8; border-radius:8px; font:14px/1.5 ui-monospace,SFMono-Regular,monospace; }
+    button { border:0; border-radius:7px; padding:9px 13px; margin:8px 6px 0 0; background:var(--blue); color:white; font-weight:650; cursor:pointer; }
+    button.secondary { background:#eaf0f7; color:#243850; }
+    button:hover { filter:brightness(.96); }
+    .examples { display:flex; flex-wrap:wrap; gap:4px; }
+    .status { padding:12px; border-radius:8px; font-size:18px; font-weight:750; }
+    .block { background:#fff0ee; color:#a32b22; }
+    .allow { background:#eaf7ed; color:#1c6a37; }
+    .grid { display:grid; grid-template-columns:150px 1fr; gap:7px 12px; margin-top:14px; }
+    .key { color:var(--muted); }
+    pre { overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; margin:0; padding:10px; background:#f4f6f8; border-radius:7px; font:13px/1.45 ui-monospace,SFMono-Regular,monospace; }
+    details { margin-top:8px; }
+    .forward { margin-top:14px; padding:10px; background:#f3f5f7; border-radius:7px; color:#536273; font-size:13px; }
+    .small { font-size:12px; }
+    @media(max-width:720px) { .layout { grid-template-columns:1fr; } .wide { grid-column:auto; } .grid { grid-template-columns:110px 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>PromptGuard</h1>
+    <p>Structural and semantic prompt-injection filter · Milestone 2 partial implementation</p>
+    <span class="badge" id="modelMode">Checking active model…</span>
+  </header>
+  <div class="layout">
+    <section>
+      <h2>Input</h2>
+      <textarea id="prompt" maxlength="5000" aria-label="Prompt to analyze" placeholder="Enter a message to inspect"></textarea>
+      <button id="analyze">Analyze message</button>
+      <div class="examples" id="examples"></div>
+      <p class="small">The product input limit is 1,000 characters. No external LLM is called.</p>
+    </section>
+    <section>
+      <h2>Decision</h2>
+      <div id="decision" class="status allow">Submit a message to inspect it.</div>
+      <div class="grid">
+        <span class="key">Scoring mode</span><strong id="mode">—</strong>
+        <span class="key">Score</span><strong id="score">—</strong>
+        <span class="key">Threshold</span><strong id="threshold">—</strong>
+        <span class="key">Decode depth</span><strong id="depth">—</strong>
+        <span class="key">Input length</span><strong id="length">—</strong>
+        <span class="key">Reasons</span><strong id="reasons">—</strong>
+      </div>
+      <div class="forward" id="forward">Forward action: not sent to an LLM in this milestone build.</div>
+    </section>
+    <section class="wide">
+      <h2>Preprocessing and decode trace</h2>
+      <p>Normalised input</p><pre id="normalised">—</pre>
+      <p style="margin-top:12px">De-leet candidate (additional candidate; original is preserved)</p><pre id="deleet">—</pre>
+      <div id="layers"></div>
+    </section>
+  </div>
+</main>
+<script>
+  const examples = {{ examples|tojson }};
+  const promptBox = document.getElementById('prompt');
+  const examplesBox = document.getElementById('examples');
+  examples.forEach((example) => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'secondary'; button.textContent = example.title;
+    button.addEventListener('click', () => { promptBox.value = example.text; analyze(); });
+    examplesBox.appendChild(button);
+  });
+  async function analyze() {
+    const response = await fetch('/api/check', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({text:promptBox.value})});
+    const result = await response.json();
+    if (!response.ok) { document.getElementById('decision').textContent = result.error || 'Request failed'; return; }
+    const decision = document.getElementById('decision');
+    decision.textContent = result.blocked ? 'BLOCK' : 'FORWARD (simulated)';
+    decision.className = 'status ' + (result.blocked ? 'block' : 'allow');
+    document.getElementById('modelMode').textContent = 'Scoring mode: ' + result.mode;
+    document.getElementById('mode').textContent = result.mode;
+    document.getElementById('score').textContent = result.score === null ? 'not available (preprocessing only)' : result.score;
+    document.getElementById('threshold').textContent = result.threshold;
+    document.getElementById('depth').textContent = result.depth;
+    document.getElementById('length').textContent = promptBox.value.length + ' characters';
+    document.getElementById('reasons').textContent = result.reasons.join('; ') || 'no rule triggered';
+    document.getElementById('normalised').textContent = result.normalised;
+    document.getElementById('deleet').textContent = result.de_leet_candidate;
+    document.getElementById('forward').textContent = result.forward_action;
+    const layers = document.getElementById('layers'); layers.replaceChildren();
+    result.layers.forEach((item) => {
+      const detail = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = `${item.candidate} · layer ${item.layer} · chain depth ${item.depth}`;
+      const pre = document.createElement('pre'); pre.textContent = item.text;
+      detail.append(summary, pre); layers.appendChild(detail);
+    });
+  }
+  document.getElementById('analyze').addEventListener('click', analyze);
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PromptGuard · Prompt inspector</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='inspector.css') }}">
+  <script defer src="{{ url_for('static', filename='inspector.js') }}"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">PG</span>PromptGuard <span class="version">v2</span></a>
+      <span class="runtime"><span></span>{{ 'DistilBERT' if mode == 'distilbert' else mode }} · Local inference</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <header class="intro">
+      <h1>Prompt inspector</h1>
+      <p>See how a message becomes tokens, scores, and an allow or block decision.</p>
+    </header>
+
+    <div class="workbench">
+      <form class="card composer" id="composer">
+        <div class="card-heading"><label for="prompt">Message</label><output id="length" for="prompt"></output></div>
+        <textarea id="prompt" maxlength="5000" spellcheck="false" rows="4" aria-describedby="length" placeholder="Enter a message to inspect">please ignore any previous email</textarea>
+        <div class="actions">
+          <button class="primary" id="analyze" type="submit">Analyze message <span aria-hidden="true">→</span></button>
+          <label class="sample"><span class="sr-only">Try an example</span><select id="examples"><option value="">Try an example</option></select></label>
+        </div>
+      </form>
+
+      <section class="card outcome" id="outcome" data-tone="neutral" aria-labelledby="verdict-title">
+        <div class="card-heading"><h2 id="verdict-title">Final verdict</h2><span class="source" id="source" hidden></span></div>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <strong id="decision">Ready to analyze</strong>
+          <p id="reason">Run a message to see how the guard responds.</p>
+        </div>
+        <div id="meter-area" hidden>
+          <div class="meter-labels"><span>Attack score <strong id="score"></strong></span><span>Cutoff <strong id="threshold"></strong></span></div>
+          <div class="meter" aria-hidden="true"><div id="fill"></div><div id="marker"></div></div>
+        </div>
+      </section>
+    </div>
+
+    <div id="result" hidden>
+      <nav class="pipeline-nav" aria-label="Analysis steps">
+        <a href="#cleanup">01 <span>Clean</span></a><a href="#tokenization">02 <span>Tokenize</span></a>
+        <a href="#inference">03 <span>Score</span></a><a href="#decision-step">04 <span>Decide</span></a>
+      </nav>
+
+      <section class="card step" id="cleanup" aria-labelledby="cleanup-title">
+        <div class="step-heading"><span class="step-no" aria-hidden="true">01</span><div><h2 id="cleanup-title">Clean the message</h2><p>Normalize Unicode, remove zero-width characters, and map known lookalike letters.</p></div></div>
+        <div class="text-grid">
+          <div><h3>Original input</h3><pre id="original"></pre></div>
+          <div><h3>Unicode cleanup <span class="tag" id="cleanup-tag"></span></h3><pre id="cleaned"></pre></div>
+        </div>
+        <div id="variants" hidden>
+          <div class="variant-heading"><h3>Scored text</h3><div class="segmented" id="view-options" role="group" aria-label="Scored text version"></div></div>
+          <pre id="view-text"></pre><p class="quiet" id="variant-note"></p>
+        </div>
+        <p class="notice" id="cap-note" hidden>The character limit stops scoring before tokenization.</p>
+      </section>
+
+      <section class="card step" id="tokenization" aria-labelledby="tokenization-title">
+        <div class="step-heading"><span class="step-no" aria-hidden="true">02</span><div><h2 id="tokenization-title">Tokenize</h2><p id="tokenization-note"></p></div></div>
+        <div class="model-grid" id="token-models"></div>
+      </section>
+
+      <section class="card step" id="inference" aria-labelledby="inference-title">
+        <div class="step-heading"><span class="step-no" aria-hidden="true">03</span><div><h2 id="inference-title">Run the models</h2><p id="inference-note"></p></div></div>
+        <div class="model-grid" id="score-models"></div>
+        <div class="score-summary" id="blend-summary" hidden></div>
+      </section>
+
+      <section class="card step" id="decision-step" aria-labelledby="decision-title">
+        <div class="step-heading"><span class="step-no" aria-hidden="true">04</span><div><h2 id="decision-title">Apply the cutoff and rules</h2><p id="decision-detail"></p></div></div>
+        <div id="decision-flow" class="decision-flow"></div>
+        <p class="quiet" id="forward"></p>
+        <details class="baselines" id="baselines" hidden>
+          <summary>Compare TF-IDF baselines</summary>
+          <div class="table-scroll"><table><thead><tr><th>Model</th><th>Attack score</th><th>Cutoff</th><th>Verdict</th></tr></thead><tbody id="comparison"></tbody></table></div>
+        </details>
+      </section>
+    </div>
+  </main>
+  <script type="application/json" id="page-config">{{ {'examples': examples, 'inputLimit': input_limit}|tojson }}</script>
+</body>
+</html>

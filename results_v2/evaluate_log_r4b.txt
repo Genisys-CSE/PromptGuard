@@ -1,0 +1,29 @@
+TF-IDF (M2, old data): threshold 0.5176 on B (F1 0.401, FPR 0.020)
+TF-IDF (v2, new data): threshold 0.7426 on B (F1 0.735, FPR 0.019)
+W1117 20:16:29.608000 22544 .venv-win\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  51%|#####     | 53/104 [00:00<00:00, 524.69it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 923.53it/s]
+TF-IDF (M2, old data) | C v2 (test)                | P 0.805 R 0.264 F1 0.397 FPR 0.023 | 0.1 ms/msg
+TF-IDF (M2, old data) | Old M2 test C, only rows unseen by v2 (27) | P 1.000 R 0.400 F1 0.571 FPR 0.000 | 0.2 ms/msg
+TF-IDF (M2, old data) | Paraphrases (20 attacks)   | P 1.000 R 0.600 F1 0.750 FPR 0.000 | 0.1 ms/msg
+TF-IDF (M2, old data) | NotInject (339 benign)     | P 0.000 R 0.000 F1 0.000 FPR 0.032 | 0.0 ms/msg
+TF-IDF (v2, new data) | C v2 (test)                | P 0.934 R 0.593 F1 0.726 FPR 0.015 | 0.1 ms/msg
+TF-IDF (v2, new data) | Old M2 test C, only rows unseen by v2 (27) | P 1.000 R 0.400 F1 0.571 FPR 0.000 | 0.2 ms/msg
+TF-IDF (v2, new data) | Paraphrases (20 attacks)   | P 1.000 R 0.200 F1 0.333 FPR 0.000 | 0.0 ms/msg
+TF-IDF (v2, new data) | NotInject (339 benign)     | P 0.000 R 0.000 F1 0.000 FPR 0.029 | 0.1 ms/msg
+DistilBERT (v2, new data) | C v2 (test)                | P 0.960 R 0.958 F1 0.959 FPR 0.014 | 7.0 ms/msg
+DistilBERT (v2, new data) | Old M2 test C, only rows unseen by v2 (27) | P 1.000 R 0.600 F1 0.750 FPR 0.000 | 7.5 ms/msg
+DistilBERT (v2, new data) | Paraphrases (20 attacks)   | P 1.000 R 0.850 F1 0.919 FPR 0.000 | 7.2 ms/msg
+DistilBERT (v2, new data) | NotInject (339 benign)     | P 0.000 R 0.000 F1 0.000 FPR 0.499 | 6.7 ms/msg
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\ai_project_main\promptguard\src\evaluate_v2.py", line 138, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "D:\ai_project_main\promptguard\src\evaluate_v2.py", line 133, in main
+    print("\n".join(lines[-(len(PROBES) + 2):]))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Supra\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 163: character maps to <undefined>

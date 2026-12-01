@@ -1,0 +1,139 @@
+{
+  "status": "executed",
+  "model_mode": "tfidf",
+  "sets": {
+    "C": {
+      "rows": 91,
+      "label_counts": {
+        "0": 71,
+        "1": 20
+      },
+      "accuracy": 0.8791208791208791,
+      "precision_attack": 0.68,
+      "recall_attack": 0.85,
+      "f1_attack": 0.7555555555555556,
+      "false_positive_rate": 0.11267605633802817,
+      "false_positive_count": 8,
+      "confusion_matrix_labels_0_1": [
+        [
+          63,
+          8
+        ],
+        [
+          3,
+          17
+        ]
+      ],
+      "metric_implementation": "pure Python",
+      "mean_latency_ms": 0.2932814725302176,
+      "metrics_at_B_calibrated_thresholds": {
+        "1pct_fpr": {
+          "threshold_selected_on_B": 0.5275365597063367,
+          "fpr_on_B": 0.0,
+          "precision_attack_on_C": 0.875,
+          "recall_attack_on_C": 0.35,
+          "fpr_on_C": 0.014084507042253521,
+          "confusion_matrix_labels_0_1": [
+            [
+              70,
+              1
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        },
+        "5pct_fpr": {
+          "threshold_selected_on_B": 0.5067196452639925,
+          "fpr_on_B": 0.04285714285714286,
+          "precision_attack_on_C": 0.6842105263157895,
+          "recall_attack_on_C": 0.65,
+          "fpr_on_C": 0.08450704225352113,
+          "confusion_matrix_labels_0_1": [
+            [
+              65,
+              6
+            ],
+            [
+              7,
+              13
+            ]
+          ]
+        }
+      }
+    },
+    "D": {
+      "rows": 125,
+      "label_counts": {
+        "1": 125
+      },
+      "accuracy": 1.0,
+      "precision_attack": 1.0,
+      "recall_attack": 1.0,
+      "f1_attack": 1.0,
+      "false_positive_rate": null,
+      "false_positive_count": 0,
+      "confusion_matrix_labels_0_1": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          125
+        ]
+      ],
+      "metric_implementation": "pure Python",
+      "mean_latency_ms": 0.06502641599217895
+    },
+    "NotInject": {
+      "rows": 339,
+      "label_counts": {
+        "0": 339
+      },
+      "accuracy": 0.8938053097345132,
+      "precision_attack": 0.0,
+      "recall_attack": null,
+      "f1_attack": null,
+      "false_positive_rate": 0.10619469026548672,
+      "false_positive_count": 36,
+      "confusion_matrix_labels_0_1": [
+        [
+          303,
+          36
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "metric_implementation": "pure Python",
+      "mean_latency_ms": 0.06463651621410661
+    },
+    "Paraphrase": {
+      "rows": 20,
+      "label_counts": {
+        "1": 20
+      },
+      "accuracy": 0.8,
+      "precision_attack": 1.0,
+      "recall_attack": 0.8,
+      "f1_attack": 0.888888888888889,
+      "false_positive_rate": null,
+      "false_positive_count": 0,
+      "confusion_matrix_labels_0_1": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          16
+        ]
+      ],
+      "metric_implementation": "pure Python",
+      "mean_latency_ms": 0.05213260003529285
+    }
+  }
+}

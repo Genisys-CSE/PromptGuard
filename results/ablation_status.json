@@ -1,0 +1,4 @@
+{
+  "status": "designed_not_run",
+  "reason": "Run encoder fine-tuning and src.train_clf to create B/C/D embeddings."
+}

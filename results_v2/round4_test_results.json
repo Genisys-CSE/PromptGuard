@@ -1,0 +1,128 @@
+{
+  "distilbert_round3": {
+    "threshold": 0.664268,
+    "C v2": {
+      "precision": 0.9581881533101045,
+      "recall": 0.9581881533101045,
+      "f1": 0.9581881533101045,
+      "fpr": 0.014808720691073632
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.5162241887905604
+    }
+  },
+  "distilbert_r4_data": {
+    "threshold": 0.475133,
+    "C v2": {
+      "precision": 0.9578454332552693,
+      "recall": 0.9500580720092915,
+      "f1": 0.953935860058309,
+      "fpr": 0.014808720691073632
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.4749262536873156
+    }
+  },
+  "distilbert_r4_mask": {
+    "threshold": 0.97711,
+    "C v2": {
+      "precision": 0.9699519230769231,
+      "recall": 0.9372822299651568,
+      "f1": 0.9533372711163616,
+      "fpr": 0.010283833813245578
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.7,
+      "f1": 0.8235294117647058,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.43952802359882004
+    }
+  },
+  "distilbert_r4_both": {
+    "threshold": 0.885434,
+    "C v2": {
+      "precision": 0.9711191335740073,
+      "recall": 0.9372822299651568,
+      "f1": 0.9539007092198581,
+      "fpr": 0.009872480460715755
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.7499999999999999,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.40707964601769914
+    }
+  },
+  "distilbert_r4b_data": {
+    "threshold": 0.856692,
+    "C v2": {
+      "precision": 0.9612220916568742,
+      "recall": 0.9500580720092915,
+      "f1": 0.955607476635514,
+      "fpr": 0.013574660633484163
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.4808259587020649
+    }
+  },
+  "distilbert_r4b_mask": {
+    "threshold": 0.236076,
+    "C v2": {
+      "precision": 0.9604190919674039,
+      "recall": 0.9581881533101045,
+      "f1": 0.9593023255813954,
+      "fpr": 0.013986013986013986
+    },
+    "Paraphrases": {
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1": 0.9189189189189189,
+      "fpr": 0.0
+    },
+    "NotInject": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.49852507374631266
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "max_length": 256,
+  "threshold": 0.931025,
+  "threshold_rule": "best F1 on B with FPR <= 2%",
+  "B_at_threshold": {
+    "threshold": 0.931025,
+    "precision": 0.9794933655006032,
+    "recall": 0.9419953596287703,
+    "f1": 0.9603784742755767,
+    "fpr": 0.007333908541846419,
+    "accuracy": 0.9789308176100628,
+    "confusion_matrix_labels_0_1": [
+      [
+        2301,
+        17
+      ],
+      [
+        50,
+        812
+      ]
+    ],
+    "rule": "best F1 on B with FPR <= 2%"
+  },
+  "best_epoch": 3,
+  "epochs": 3,
+  "batch_size": 32,
+  "learning_rate": 3e-05,
+  "warmup": "10% linear",
+  "class_weights": [
+    0.6744128857740072,
+    1.9333803313359181
+  ],
+  "train_rows": 9953,
+  "train_views": 10970,
+  "data": "data_v2/splits",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "train_minutes": 3.4,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.26479884798559783,
+      "B_auc": 0.9904827847832658,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.8930885529157667,
+        "recall": 0.9593967517401392,
+        "f1": 0.925055928411633,
+        "fpr": 0.04270923209663503,
+        "accuracy": 0.9578616352201258,
+        "confusion_matrix_labels_0_1": [
+          [
+            2219,
+            99
+          ],
+          [
+            35,
+            827
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.850903,
+        "precision": 0.9494117647058824,
+        "recall": 0.9361948955916474,
+        "f1": 0.9427570093457945,
+        "fpr": 0.018550474547023296,
+        "accuracy": 0.9691823899371069,
+        "confusion_matrix_labels_0_1": [
+          [
+            2275,
+            43
+          ],
+          [
+            55,
+            807
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.07129267677895551,
+      "B_auc": 0.9919018715630123,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.9688995215311005,
+        "recall": 0.9396751740139211,
+        "f1": 0.9540636042402827,
+        "fpr": 0.011216566005176877,
+        "accuracy": 0.9754716981132076,
+        "confusion_matrix_labels_0_1": [
+          [
+            2292,
+            26
+          ],
+          [
+            52,
+            810
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.356279,
+        "precision": 0.9679715302491103,
+        "recall": 0.9466357308584686,
+        "f1": 0.9571847507331379,
+        "fpr": 0.011647972389991372,
+        "accuracy": 0.9770440251572327,
+        "confusion_matrix_labels_0_1": [
+          [
+            2291,
+            27
+          ],
+          [
+            46,
+            816
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.026125761509245754,
+      "B_auc": 0.9923978387641158,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.9568764568764568,
+        "recall": 0.9524361948955916,
+        "f1": 0.9546511627906976,
+        "fpr": 0.015962036238136326,
+        "accuracy": 0.9754716981132076,
+        "confusion_matrix_labels_0_1": [
+          [
+            2281,
+            37
+          ],
+          [
+            41,
+            821
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.931025,
+        "precision": 0.9794933655006032,
+        "recall": 0.9419953596287703,
+        "f1": 0.9603784742755767,
+        "fpr": 0.007333908541846419,
+        "accuracy": 0.9789308176100628,
+        "confusion_matrix_labels_0_1": [
+          [
+            2301,
+            17
+          ],
+          [
+            50,
+            812
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    }
+  ],
+  "note": "Views = guard_v2.scoring_views (NFKC + zero-width + homoglyph cleanup, plus de-leet copy). No decoding."
+}

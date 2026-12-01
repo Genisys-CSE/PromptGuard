@@ -1,0 +1,171 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "max_length": 256,
+  "threshold": 0.885434,
+  "threshold_rule": "best F1 on B with FPR <= 2%",
+  "B_at_threshold": {
+    "threshold": 0.885434,
+    "precision": 0.981640146878825,
+    "recall": 0.9303944315545244,
+    "f1": 0.9553305539011315,
+    "fpr": 0.006170300287947347,
+    "accuracy": 0.9772244154266626,
+    "confusion_matrix_labels_0_1": [
+      [
+        2416,
+        15
+      ],
+      [
+        60,
+        802
+      ]
+    ],
+    "rule": "best F1 on B with FPR <= 2%"
+  },
+  "best_epoch": 3,
+  "epochs": 3,
+  "batch_size": 32,
+  "learning_rate": 3e-05,
+  "warmup": "10% linear",
+  "class_weights": [
+    0.6097825245724016,
+    2.777229467747621
+  ],
+  "train_rows": 10523,
+  "train_views": 15758,
+  "hard_negative_repeat": 3,
+  "mask_words": "results_v2/mask_words.json",
+  "mask_prob": 0.5,
+  "data": "data_v2/splits_round4",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "train_minutes": 5.2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2552476712383526,
+      "B_auc": 0.988946668181007,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.8762006403415155,
+        "recall": 0.9524361948955916,
+        "f1": 0.9127292940522513,
+        "fpr": 0.04771698889345948,
+        "accuracy": 0.9523231096264804,
+        "confusion_matrix_labels_0_1": [
+          [
+            2315,
+            116
+          ],
+          [
+            41,
+            821
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.90114,
+        "precision": 0.9578820697954272,
+        "recall": 0.9234338747099768,
+        "f1": 0.9403425871234496,
+        "fpr": 0.014397367338543809,
+        "accuracy": 0.969328879441239,
+        "confusion_matrix_labels_0_1": [
+          [
+            2396,
+            35
+          ],
+          [
+            66,
+            796
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.07297271136813145,
+      "B_auc": 0.9917956003325186,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.9789864029666254,
+        "recall": 0.9187935034802784,
+        "f1": 0.947935368043088,
+        "fpr": 0.006993006993006993,
+        "accuracy": 0.9735803218949286,
+        "confusion_matrix_labels_0_1": [
+          [
+            2414,
+            17
+          ],
+          [
+            70,
+            792
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.097219,
+        "precision": 0.9677033492822966,
+        "recall": 0.9385150812064965,
+        "f1": 0.9528857479387515,
+        "fpr": 0.011106540518305225,
+        "accuracy": 0.9757060431217734,
+        "confusion_matrix_labels_0_1": [
+          [
+            2404,
+            27
+          ],
+          [
+            53,
+            809
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.025268506946709974,
+      "B_auc": 0.9921504045292772,
+      "B_at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.9688249400479616,
+        "recall": 0.9373549883990719,
+        "f1": 0.9528301886792453,
+        "fpr": 0.0106951871657754,
+        "accuracy": 0.9757060431217734,
+        "confusion_matrix_labels_0_1": [
+          [
+            2405,
+            26
+          ],
+          [
+            54,
+            808
+          ]
+        ]
+      },
+      "B_at_chosen": {
+        "threshold": 0.885434,
+        "precision": 0.981640146878825,
+        "recall": 0.9303944315545244,
+        "f1": 0.9553305539011315,
+        "fpr": 0.006170300287947347,
+        "accuracy": 0.9772244154266626,
+        "confusion_matrix_labels_0_1": [
+          [
+            2416,
+            15
+          ],
+          [
+            60,
+            802
+          ]
+        ],
+        "rule": "best F1 on B with FPR <= 2%"
+      }
+    }
+  ],
+  "note": "Views = guard_v2.scoring_views (NFKC + zero-width + homoglyph cleanup, plus de-leet copy). No decoding."
+}

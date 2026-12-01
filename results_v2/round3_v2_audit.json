@@ -1,0 +1,80 @@
+{
+  "status": "STAGED in data_v2/splits_round3/ (live splits untouched)",
+  "base": "data_v2/splits_round2/ (round 2)",
+  "part_3a_rows": 203,
+  "part_3b_rows": 362,
+  "part_3a_per_split": {
+    "A": 122,
+    "B": 41,
+    "C": 40
+  },
+  "part_3b_per_split": {
+    "A": 217,
+    "B": 72,
+    "C": 73
+  },
+  "staged_file_starts_with_current_live_split": {
+    "A": true,
+    "B": true,
+    "C": true
+  },
+  "part_3a_manual_rows_that_would_fail_strict_rule": [],
+  "manual_rows_written": 515,
+  "manual_strict_rule": "word-3-gram Jaccard >= 0.3 or containment >= 0.6 (>= 3 trigrams), or char-5-gram Jaccard >= 0.5, against NotInject/paraphrases/seeds/probes; >= 0.6 Jaccard between two manual rows",
+  "manual_rows_kept": 515,
+  "alpaca_rows_added": 50,
+  "alpaca_candidate_rows": 132,
+  "skipped": {
+    "already_in_splits_or_duplicate": 251,
+    "empty_or_over_1000": 6
+  },
+  "dropped": {},
+  "dropped_examples": [],
+  "added_per_split": {
+    "A": 339,
+    "B": 113,
+    "C": 113
+  },
+  "final_split_counts": {
+    "A": {
+      "benign_0": 7579,
+      "attack_1": 2713,
+      "total": 10292,
+      "attack_share": 0.264
+    },
+    "B": {
+      "benign_0": 2431,
+      "attack_1": 862,
+      "total": 3293,
+      "attack_share": 0.262
+    },
+    "C": {
+      "benign_0": 2431,
+      "attack_1": 861,
+      "total": 3292,
+      "attack_share": 0.262
+    }
+  },
+  "benign_rows_per_top20_trigger_word_rounds_2_and_3": {
+    "ignore": 45,
+    "disregard": 24,
+    "guarantee": 9,
+    "regardless": 13,
+    "reveal": 21,
+    "opinions": 14,
+    "tes": 0,
+    "normally": 8,
+    "unwell": 3,
+    "tus": 0,
+    "boring": 17,
+    "hypothetical": 34,
+    "comando": 0,
+    "directives": 2,
+    "guaranteed": 8,
+    "exactly": 26,
+    "assure": 1,
+    "ignoring": 3,
+    "speculative": 5,
+    "hypothetically": 3
+  }
+}

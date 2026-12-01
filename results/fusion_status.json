@@ -1,0 +1,4 @@
+{
+  "status": "not_run",
+  "reason": "Fine-tuned encoder artifact is absent; no random embeddings are used."
+}

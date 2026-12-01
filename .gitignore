@@ -1,0 +1,13 @@
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+results/encoder_checkpoints/
+results/encoder/
+
+# model weights (over GitHub file limit), raw dataset cache, local files
+*.safetensors
+data_v2/raw/
+PROGRESS.md
+report/

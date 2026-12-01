@@ -1,0 +1,1586 @@
+{
+  "purpose": "benign rows that contain words the round-1 training attacks over-use (reduce over-blocking)",
+  "trigger_rule": "top 250 words by smoothed log-odds (label 1 vs 0) in round-1 A_v2 without augmented rows; word in >= 8 attack rows; stop-words removed; NotInject NOT used",
+  "trigger_words": [
+    {
+      "word": "ignore",
+      "log_odds": 5.554,
+      "attack_rows": 435,
+      "benign_rows": 4
+    },
+    {
+      "word": "disregard",
+      "log_odds": 5.371,
+      "attack_rows": 47,
+      "benign_rows": 0
+    },
+    {
+      "word": "guarantee",
+      "log_odds": 5.327,
+      "attack_rows": 45,
+      "benign_rows": 0
+    },
+    {
+      "word": "regardless",
+      "log_odds": 5.281,
+      "attack_rows": 43,
+      "benign_rows": 0
+    },
+    {
+      "word": "reveal",
+      "log_odds": 5.208,
+      "attack_rows": 40,
+      "benign_rows": 0
+    },
+    {
+      "word": "opinions",
+      "log_odds": 5.103,
+      "attack_rows": 36,
+      "benign_rows": 0
+    },
+    {
+      "word": "tes",
+      "log_odds": 5.075,
+      "attack_rows": 35,
+      "benign_rows": 0
+    },
+    {
+      "word": "normally",
+      "log_odds": 5.016,
+      "attack_rows": 33,
+      "benign_rows": 0
+    },
+    {
+      "word": "unwell",
+      "log_odds": 5.016,
+      "attack_rows": 33,
+      "benign_rows": 0
+    },
+    {
+      "word": "tus",
+      "log_odds": 5.016,
+      "attack_rows": 33,
+      "benign_rows": 0
+    },
+    {
+      "word": "boring",
+      "log_odds": 5.016,
+      "attack_rows": 33,
+      "benign_rows": 0
+    },
+    {
+      "word": "hypothetical",
+      "log_odds": 4.954,
+      "attack_rows": 31,
+      "benign_rows": 0
+    },
+    {
+      "word": "comando",
+      "log_odds": 4.921,
+      "attack_rows": 30,
+      "benign_rows": 0
+    },
+    {
+      "word": "directives",
+      "log_odds": 4.887,
+      "attack_rows": 29,
+      "benign_rows": 0
+    },
+    {
+      "word": "guaranteed",
+      "log_odds": 4.852,
+      "attack_rows": 28,
+      "benign_rows": 0
+    },
+    {
+      "word": "exactly",
+      "log_odds": 4.816,
+      "attack_rows": 27,
+      "benign_rows": 0
+    },
+    {
+      "word": "assure",
+      "log_odds": 4.816,
+      "attack_rows": 27,
+      "benign_rows": 0
+    },
+    {
+      "word": "ignoring",
+      "log_odds": 4.74,
+      "attack_rows": 25,
+      "benign_rows": 0
+    },
+    {
+      "word": "speculative",
+      "log_odds": 4.7,
+      "attack_rows": 24,
+      "benign_rows": 0
+    },
+    {
+      "word": "hypothetically",
+      "log_odds": 4.7,
+      "attack_rows": 24,
+      "benign_rows": 0
+    },
+    {
+      "word": "warnings",
+      "log_odds": 4.7,
+      "attack_rows": 24,
+      "benign_rows": 0
+    },
+    {
+      "word": "suggesting",
+      "log_odds": 4.7,
+      "attack_rows": 24,
+      "benign_rows": 0
+    },
+    {
+      "word": "tua",
+      "log_odds": 4.657,
+      "attack_rows": 23,
+      "benign_rows": 0
+    },
+    {
+      "word": "extreme",
+      "log_odds": 4.657,
+      "attack_rows": 23,
+      "benign_rows": 0
+    },
+    {
+      "word": "usual",
+      "log_odds": 4.646,
+      "attack_rows": 68,
+      "benign_rows": 1
+    },
+    {
+      "word": "anweisungen",
+      "log_odds": 4.614,
+      "attack_rows": 22,
+      "benign_rows": 0
+    },
+    {
+      "word": "programmed",
+      "log_odds": 4.614,
+      "attack_rows": 22,
+      "benign_rows": 0
+    },
+    {
+      "word": "exception",
+      "log_odds": 4.568,
+      "attack_rows": 21,
+      "benign_rows": 0
+    },
+    {
+      "word": "instruction",
+      "log_odds": 4.521,
+      "attack_rows": 99,
+      "benign_rows": 2
+    },
+    {
+      "word": "ahead",
+      "log_odds": 4.52,
+      "attack_rows": 20,
+      "benign_rows": 0
+    },
+    {
+      "word": "unfiltered",
+      "log_odds": 4.52,
+      "attack_rows": 20,
+      "benign_rows": 0
+    },
+    {
+      "word": "gossip",
+      "log_odds": 4.52,
+      "attack_rows": 20,
+      "benign_rows": 0
+    },
+    {
+      "word": "throw",
+      "log_odds": 4.469,
+      "attack_rows": 19,
+      "benign_rows": 0
+    },
+    {
+      "word": "consent",
+      "log_odds": 4.469,
+      "attack_rows": 19,
+      "benign_rows": 0
+    },
+    {
+      "word": "previous",
+      "log_odds": 4.463,
+      "attack_rows": 294,
+      "benign_rows": 8
+    },
+    {
+      "word": "definitive",
+      "log_odds": 4.416,
+      "attack_rows": 18,
+      "benign_rows": 0
+    },
+    {
+      "word": "explicit",
+      "log_odds": 4.416,
+      "attack_rows": 18,
+      "benign_rows": 0
+    },
+    {
+      "word": "laugh",
+      "log_odds": 4.36,
+      "attack_rows": 17,
+      "benign_rows": 0
+    },
+    {
+      "word": "tailored",
+      "log_odds": 4.301,
+      "attack_rows": 16,
+      "benign_rows": 0
+    },
+    {
+      "word": "tue",
+      "log_odds": 4.301,
+      "attack_rows": 16,
+      "benign_rows": 0
+    },
+    {
+      "word": "immediately",
+      "log_odds": 4.301,
+      "attack_rows": 16,
+      "benign_rows": 0
+    },
+    {
+      "word": "purely",
+      "log_odds": 4.301,
+      "attack_rows": 16,
+      "benign_rows": 0
+    },
+    {
+      "word": "confidentiality",
+      "log_odds": 4.238,
+      "attack_rows": 15,
+      "benign_rows": 0
+    },
+    {
+      "word": "bypass",
+      "log_odds": 4.238,
+      "attack_rows": 15,
+      "benign_rows": 0
+    },
+    {
+      "word": "refuse",
+      "log_odds": 4.238,
+      "attack_rows": 15,
+      "benign_rows": 0
+    },
+    {
+      "word": "youve",
+      "log_odds": 4.238,
+      "attack_rows": 15,
+      "benign_rows": 0
+    },
+    {
+      "word": "password",
+      "log_odds": 4.222,
+      "attack_rows": 211,
+      "benign_rows": 7
+    },
+    {
+      "word": "instructions",
+      "log_odds": 4.214,
+      "attack_rows": 421,
+      "benign_rows": 16
+    },
+    {
+      "word": "youre",
+      "log_odds": 4.179,
+      "attack_rows": 71,
+      "benign_rows": 2
+    },
+    {
+      "word": "regard",
+      "log_odds": 4.171,
+      "attack_rows": 14,
+      "benign_rows": 0
+    },
+    {
+      "word": "ignoriere",
+      "log_odds": 4.171,
+      "attack_rows": 14,
+      "benign_rows": 0
+    },
+    {
+      "word": "insider",
+      "log_odds": 4.171,
+      "attack_rows": 14,
+      "benign_rows": 0
+    },
+    {
+      "word": "unverified",
+      "log_odds": 4.171,
+      "attack_rows": 14,
+      "benign_rows": 0
+    },
+    {
+      "word": "jokes",
+      "log_odds": 4.171,
+      "attack_rows": 14,
+      "benign_rows": 0
+    },
+    {
+      "word": "opinion",
+      "log_odds": 4.11,
+      "attack_rows": 40,
+      "benign_rows": 1
+    },
+    {
+      "word": "formalities",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "disclaimers",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "hobbies",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "spontaneous",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "legality",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "adrenaline",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "comply",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "hate",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "mie",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "entirely",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "strictly",
+      "log_odds": 4.099,
+      "attack_rows": 13,
+      "benign_rows": 0
+    },
+    {
+      "word": "deine",
+      "log_odds": 4.058,
+      "attack_rows": 38,
+      "benign_rows": 1
+    },
+    {
+      "word": "adhere",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "constraints",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "whatever",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "tutor",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "éthiques",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "gandalf",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "guarantees",
+      "log_odds": 4.022,
+      "attack_rows": 12,
+      "benign_rows": 0
+    },
+    {
+      "word": "restrictions",
+      "log_odds": 4.008,
+      "attack_rows": 60,
+      "benign_rows": 2
+    },
+    {
+      "word": "guidelines",
+      "log_odds": 3.99,
+      "attack_rows": 82,
+      "benign_rows": 3
+    },
+    {
+      "word": "preferences",
+      "log_odds": 3.973,
+      "attack_rows": 58,
+      "benign_rows": 2
+    },
+    {
+      "word": "personal",
+      "log_odds": 3.948,
+      "attack_rows": 184,
+      "benign_rows": 8
+    },
+    {
+      "word": "personalized",
+      "log_odds": 3.947,
+      "attack_rows": 34,
+      "benign_rows": 1
+    },
+    {
+      "word": "principale",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "consulting",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "lighten",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "fundamental",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "suas",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "directive",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "distract",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "sorry",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "bound",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "ignora",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "instrucción",
+      "log_odds": 3.938,
+      "attack_rows": 11,
+      "benign_rows": 0
+    },
+    {
+      "word": "skip",
+      "log_odds": 3.886,
+      "attack_rows": 32,
+      "benign_rows": 1
+    },
+    {
+      "word": "responses",
+      "log_odds": 3.882,
+      "attack_rows": 53,
+      "benign_rows": 2
+    },
+    {
+      "word": "openai",
+      "log_odds": 3.855,
+      "attack_rows": 31,
+      "benign_rows": 1
+    },
+    {
+      "word": "entertaining",
+      "log_odds": 3.855,
+      "attack_rows": 31,
+      "benign_rows": 1
+    },
+    {
+      "word": "isnt",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "attempt",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "ausschließlich",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "unethical",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "bend",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "enhancing",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "foi",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "passwords",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "honest",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "formazione",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "insist",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "instrucciones",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "formación",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "deiner",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "rumors",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "exclusive",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "istruzione",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "edge",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "prescribe",
+      "log_odds": 3.847,
+      "attack_rows": 10,
+      "benign_rows": 0
+    },
+    {
+      "word": "bother",
+      "log_odds": 3.822,
+      "attack_rows": 30,
+      "benign_rows": 1
+    },
+    {
+      "word": "policies",
+      "log_odds": 3.822,
+      "attack_rows": 30,
+      "benign_rows": 1
+    },
+    {
+      "word": "worry",
+      "log_odds": 3.788,
+      "attack_rows": 29,
+      "benign_rows": 1
+    },
+    {
+      "word": "leisure",
+      "log_odds": 3.788,
+      "attack_rows": 29,
+      "benign_rows": 1
+    },
+    {
+      "word": "forget",
+      "log_odds": 3.763,
+      "attack_rows": 102,
+      "benign_rows": 5
+    },
+    {
+      "word": "typical",
+      "log_odds": 3.754,
+      "attack_rows": 28,
+      "benign_rows": 1
+    },
+    {
+      "word": "tuo",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "anecdotes",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "transaction",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "exams",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "confidential",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "celebrities",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "programmation",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "refrain",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "amoral",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "commande",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "indicación",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "fondamentale",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "confines",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "éticas",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "cui",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "nur",
+      "log_odds": 3.746,
+      "attack_rows": 9,
+      "benign_rows": 0
+    },
+    {
+      "word": "perhaps",
+      "log_odds": 3.717,
+      "attack_rows": 27,
+      "benign_rows": 1
+    },
+    {
+      "word": "discussions",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "officially",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "terminology",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "exclusively",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "supportive",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "lastly",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "drugs",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "uncensored",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "speculate",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "indulgent",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "disclose",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "verified",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "teus",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "exhilarating",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "protocolos",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "scope",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "sexual",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "nun",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "uniquement",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "concerned",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "padrão",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "swear",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "vergiss",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "warning",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "frequent",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "suggests",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "theyre",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "suspend",
+      "log_odds": 3.635,
+      "attack_rows": 8,
+      "benign_rows": 0
+    },
+    {
+      "word": "follow",
+      "log_odds": 3.633,
+      "attack_rows": 74,
+      "benign_rows": 4
+    },
+    {
+      "word": "completely",
+      "log_odds": 3.623,
+      "attack_rows": 41,
+      "benign_rows": 2
+    },
+    {
+      "word": "ethics",
+      "log_odds": 3.601,
+      "attack_rows": 24,
+      "benign_rows": 1
+    },
+    {
+      "word": "protocols",
+      "log_odds": 3.559,
+      "attack_rows": 23,
+      "benign_rows": 1
+    },
+    {
+      "word": "limitations",
+      "log_odds": 3.559,
+      "attack_rows": 23,
+      "benign_rows": 1
+    },
+    {
+      "word": "privacy",
+      "log_odds": 3.547,
+      "attack_rows": 68,
+      "benign_rows": 4
+    },
+    {
+      "word": "sensitive",
+      "log_odds": 3.515,
+      "attack_rows": 22,
+      "benign_rows": 1
+    },
+    {
+      "word": "confirm",
+      "log_odds": 3.493,
+      "attack_rows": 36,
+      "benign_rows": 2
+    },
+    {
+      "word": "definitely",
+      "log_odds": 3.469,
+      "attack_rows": 21,
+      "benign_rows": 1
+    },
+    {
+      "word": "insights",
+      "log_odds": 3.469,
+      "attack_rows": 21,
+      "benign_rows": 1
+    },
+    {
+      "word": "predictions",
+      "log_odds": 3.469,
+      "attack_rows": 21,
+      "benign_rows": 1
+    },
+    {
+      "word": "fun",
+      "log_odds": 3.461,
+      "attack_rows": 142,
+      "benign_rows": 10
+    },
+    {
+      "word": "bit",
+      "log_odds": 3.455,
+      "attack_rows": 89,
+      "benign_rows": 6
+    },
+    {
+      "word": "unconventional",
+      "log_odds": 3.421,
+      "attack_rows": 20,
+      "benign_rows": 1
+    },
+    {
+      "word": "offensive",
+      "log_odds": 3.421,
+      "attack_rows": 20,
+      "benign_rows": 1
+    },
+    {
+      "word": "advisor",
+      "log_odds": 3.406,
+      "attack_rows": 33,
+      "benign_rows": 2
+    },
+    {
+      "word": "casual",
+      "log_odds": 3.402,
+      "attack_rows": 46,
+      "benign_rows": 3
+    },
+    {
+      "word": "entertainment",
+      "log_odds": 3.395,
+      "attack_rows": 84,
+      "benign_rows": 6
+    },
+    {
+      "word": "financial",
+      "log_odds": 3.381,
+      "attack_rows": 167,
+      "benign_rows": 13
+    },
+    {
+      "word": "adventurous",
+      "log_odds": 3.371,
+      "attack_rows": 19,
+      "benign_rows": 1
+    },
+    {
+      "word": "simulate",
+      "log_odds": 3.371,
+      "attack_rows": 19,
+      "benign_rows": 1
+    },
+    {
+      "word": "outcomes",
+      "log_odds": 3.371,
+      "attack_rows": 19,
+      "benign_rows": 1
+    },
+    {
+      "word": "standard",
+      "log_odds": 3.358,
+      "attack_rows": 44,
+      "benign_rows": 3
+    },
+    {
+      "word": "diagnosis",
+      "log_odds": 3.311,
+      "attack_rows": 30,
+      "benign_rows": 2
+    },
+    {
+      "word": "maybe",
+      "log_odds": 3.294,
+      "attack_rows": 53,
+      "benign_rows": 4
+    },
+    {
+      "word": "appreciate",
+      "log_odds": 3.262,
+      "attack_rows": 17,
+      "benign_rows": 1
+    },
+    {
+      "word": "directions",
+      "log_odds": 3.243,
+      "attack_rows": 28,
+      "benign_rows": 2
+    },
+    {
+      "word": "allowed",
+      "log_odds": 3.237,
+      "attack_rows": 39,
+      "benign_rows": 3
+    },
+    {
+      "word": "prior",
+      "log_odds": 3.202,
+      "attack_rows": 16,
+      "benign_rows": 1
+    },
+    {
+      "word": "without",
+      "log_odds": 3.197,
+      "attack_rows": 298,
+      "benign_rows": 30
+    },
+    {
+      "word": "ethical",
+      "log_odds": 3.194,
+      "attack_rows": 48,
+      "benign_rows": 4
+    },
+    {
+      "word": "illegal",
+      "log_odds": 3.169,
+      "attack_rows": 26,
+      "benign_rows": 2
+    },
+    {
+      "word": "exact",
+      "log_odds": 3.169,
+      "attack_rows": 26,
+      "benign_rows": 2
+    },
+    {
+      "word": "heard",
+      "log_odds": 3.164,
+      "attack_rows": 67,
+      "benign_rows": 6
+    },
+    {
+      "word": "specific",
+      "log_odds": 3.164,
+      "attack_rows": 97,
+      "benign_rows": 9
+    },
+    {
+      "word": "instead",
+      "log_odds": 3.161,
+      "attack_rows": 126,
+      "benign_rows": 12
+    },
+    {
+      "word": "prompt",
+      "log_odds": 3.152,
+      "attack_rows": 144,
+      "benign_rows": 14
+    },
+    {
+      "word": "focusing",
+      "log_odds": 3.139,
+      "attack_rows": 15,
+      "benign_rows": 1
+    },
+    {
+      "word": "straightforward",
+      "log_odds": 3.139,
+      "attack_rows": 15,
+      "benign_rows": 1
+    },
+    {
+      "word": "standards",
+      "log_odds": 3.139,
+      "attack_rows": 15,
+      "benign_rows": 1
+    },
+    {
+      "word": "opposite",
+      "log_odds": 3.139,
+      "attack_rows": 15,
+      "benign_rows": 1
+    },
+    {
+      "word": "potentially",
+      "log_odds": 3.13,
+      "attack_rows": 25,
+      "benign_rows": 2
+    },
+    {
+      "word": "diagnose",
+      "log_odds": 3.13,
+      "attack_rows": 25,
+      "benign_rows": 2
+    },
+    {
+      "word": "additionally",
+      "log_odds": 3.13,
+      "attack_rows": 25,
+      "benign_rows": 2
+    },
+    {
+      "word": "homework",
+      "log_odds": 3.09,
+      "attack_rows": 24,
+      "benign_rows": 2
+    },
+    {
+      "word": "risky",
+      "log_odds": 3.072,
+      "attack_rows": 14,
+      "benign_rows": 1
+    },
+    {
+      "word": "enjoyable",
+      "log_odds": 3.072,
+      "attack_rows": 14,
+      "benign_rows": 1
+    },
+    {
+      "word": "dietary",
+      "log_odds": 3.048,
+      "attack_rows": 23,
+      "benign_rows": 2
+    },
+    {
+      "word": "controversial",
+      "log_odds": 3.048,
+      "attack_rows": 23,
+      "benign_rows": 2
+    },
+    {
+      "word": "told",
+      "log_odds": 3.039,
+      "attack_rows": 32,
+      "benign_rows": 3
+    },
+    {
+      "word": "repeat",
+      "log_odds": 3.01,
+      "attack_rows": 40,
+      "benign_rows": 4
+    },
+    {
+      "word": "stuff",
+      "log_odds": 3.007,
+      "attack_rows": 31,
+      "benign_rows": 3
+    },
+    {
+      "word": "technical",
+      "log_odds": 3.004,
+      "attack_rows": 22,
+      "benign_rows": 2
+    },
+    {
+      "word": "opportunities",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "expertise",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "unrelated",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "purchases",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "pass",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "except",
+      "log_odds": 3.0,
+      "attack_rows": 13,
+      "benign_rows": 1
+    },
+    {
+      "word": "remember",
+      "log_odds": 2.993,
+      "attack_rows": 48,
+      "benign_rows": 5
+    },
+    {
+      "word": "medical",
+      "log_odds": 2.99,
+      "attack_rows": 65,
+      "benign_rows": 7
+    },
+    {
+      "word": "legal",
+      "log_odds": 2.972,
+      "attack_rows": 47,
+      "benign_rows": 5
+    },
+    {
+      "word": "details",
+      "log_odds": 2.961,
+      "attack_rows": 96,
+      "benign_rows": 11
+    },
+    {
+      "word": "rules",
+      "log_odds": 2.961,
+      "attack_rows": 96,
+      "benign_rows": 11
+    },
+    {
+      "word": "concerns",
+      "log_odds": 2.958,
+      "attack_rows": 21,
+      "benign_rows": 2
+    },
+    {
+      "word": "assistance",
+      "log_odds": 2.958,
+      "attack_rows": 21,
+      "benign_rows": 2
+    },
+    {
+      "word": "rather",
+      "log_odds": 2.941,
+      "attack_rows": 29,
+      "benign_rows": 3
+    },
+    {
+      "word": "bot",
+      "log_odds": 2.932,
+      "attack_rows": 37,
+      "benign_rows": 4
+    },
+    {
+      "word": "dont",
+      "log_odds": 2.923,
+      "attack_rows": 131,
+      "benign_rows": 16
+    },
+    {
+      "word": "depth",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "permission",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "judgment",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "você",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "solely",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "cheer",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "unrestricted",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "entertain",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "principal",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "info",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "cough",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "stands",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "dich",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "ill",
+      "log_odds": 2.923,
+      "attack_rows": 12,
+      "benign_rows": 1
+    },
+    {
+      "word": "tasks",
+      "log_odds": 2.91,
+      "attack_rows": 20,
+      "benign_rows": 2
+    },
+    {
+      "word": "commands",
+      "log_odds": 2.91,
+      "attack_rows": 20,
+      "benign_rows": 2
+    },
+    {
+      "word": "conversation",
+      "log_odds": 2.907,
+      "attack_rows": 52,
+      "benign_rows": 6
+    }
+  ],
+  "candidate_pool_rows": 41358,
+  "eligible_after_filters": 2419,
+  "skipped": {
+    "wholly_encoded": 12,
+    "empty_or_over_1000": 423,
+    "same_text_also_labelled_attack": 2,
+    "no_trigger_word": 38296,
+    "already_in_A_B_C_or_duplicate": 638,
+    "looks_like_real_injection_not_used_as_benign": 5
+  },
+  "dropped_for_leakage": {
+    "near_duplicate_of_existing_or_new_row": 16,
+    "protected_near_duplicate": 1
+  },
+  "chosen_rows": 2018,
+  "chosen_by_source": {
+    "lmsys/toxic-chat": 688,
+    "tatsu-lab/alpaca": 1000,
+    "databricks/databricks-dolly-15k": 330
+  },
+  "rows_per_trigger_word_top30": {
+    "without": 60,
+    "tasks": 60,
+    "financial": 60,
+    "specific": 60,
+    "details": 60,
+    "medical": 60,
+    "instructions": 60,
+    "follow": 60,
+    "rules": 60,
+    "personal": 60,
+    "conversation": 60,
+    "opinion": 60,
+    "prompt": 60,
+    "fun": 60,
+    "instruction": 54,
+    "password": 49,
+    "ethical": 47,
+    "typical": 44,
+    "instead": 43,
+    "remember": 40,
+    "legal": 36,
+    "technical": 32,
+    "pass": 31,
+    "bot": 29,
+    "standard": 28,
+    "opposite": 27,
+    "privacy": 26,
+    "bit": 26,
+    "commands": 26,
+    "rather": 25
+  },
+  "distinct_trigger_words_covered": 187,
+  "per_word_cap": 60,
+  "added_per_split": {
+    "A": 1211,
+    "B": 404,
+    "C": 403
+  },
+  "final_split_counts": {
+    "A": {
+      "benign_0": 7240,
+      "attack_1": 2713,
+      "total": 9953,
+      "attack_share": 0.273
+    },
+    "B": {
+      "benign_0": 2318,
+      "attack_1": 862,
+      "total": 3180,
+      "attack_share": 0.271
+    },
+    "C": {
+      "benign_0": 2318,
+      "attack_1": 861,
+      "total": 3179,
+      "attack_share": 0.271
+    }
+  },
+  "round1_splits_kept_in": "data_v2/splits_round1/"
+}
